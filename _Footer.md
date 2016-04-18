@@ -1,0 +1,3 @@
+**A Message to Contributors:**
+
+This repository is using the centralized workflow style  that can be found [here](https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow).  This site provides an excellent overview of both the centralized workflow and basic git usage.  You are welcome to contribute without using git (i.e. via the web interface), but it is your responsibility to reconcile any conflicts.  **Please ensure you have the latest commit before pushing any changes to ensure that other users' contributions are not overwritten.**
